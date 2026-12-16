@@ -10,6 +10,12 @@ Fontes usadas para modelar (lidas na íntegra):
   (120 itens Certo/Errado) – `cdn.cebraspe.org.br/concursos/HUB_18_MULTIPROFISSIONAL/arquivos/370_RMULT_002_01.PDF`
 - Caderno oficial Cebraspe – Prefeitura de São Cristóvão/SE 2023, Nutricionista
   (múltipla escolha A–D; só como contraste de formato).
+- Caderno oficial Cebraspe – SESAU/AL 2026, Especialista em Saúde – Nutrição (C/E, 120 itens,
+  mesmo formato da SES-DF): texto em `cebraspe/provas/sesau-al-2026-nutricao.txt`. **É a referência
+  mais próxima da prova da SES-DF**: Português com texto literário (Machado de Assis, Graciliano
+  Ramos) e itens de crase, colocação pronominal e sentido; ética no serviço público e ética × moral;
+  em Nutrição, fibras e biodisponibilidade, DRIs (EAR × UL), caso clínico com ASG, Guias Alimentares
+  (2014 e menores de 2 anos), Código de Ética CFN 599/2018, nutrição esportiva e DTHA.
 - Edital SES-DF 2026, itens 8, 9, 10 e 17 (formato, pontuação e conteúdo).
 
 ---

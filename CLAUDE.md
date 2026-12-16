@@ -10,3 +10,16 @@ nível de cobrança da seção 5 e gabarito comentado no fim.
 O sistema de estudos dela é o artifact "Sistema de Estudos – SES-DF Nutricionista"
 (https://claude.ai/artifact/5A35wDoEvKT3VLeqPwtKUh); os resultados de simulados podem ser
 lançados na aba Questões.
+
+## Redação (prova discursiva) e atualidades
+
+Quando ela pedir **tema de redação**, **correção de redação** ou ajuda com **atualidades**, leia
+`cebraspe/MODELO_DISCURSIVA.md` e siga o formato real do Cebraspe 2026 e o roteiro de correção
+(nota por aspecto, lista de erros e NPD = NC − 6 × NE ÷ TL). Guia visual dela: artifact
+"Discursiva SES-DF – Redação e Atualidades" (https://claude.ai/artifact/35tGg9b4JpYqEZq7B69iUV).
+
+## Provas reais de referência
+
+`cebraspe/provas/` tem o texto de cadernos oficiais do Cebraspe: Nutrição SESAU/AL 2026 (o mais
+parecido com a SES-DF), Nutrição HUB 2018 e as discursivas da SESAU/AL 2026. Use-os como padrão de
+estilo e nível; não copie itens literalmente para os simulados.
