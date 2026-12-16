@@ -234,6 +234,39 @@ Fundamentos e Avaliação Nutricional 9 · Clínica e Dietoterapia (inclui TNE/T
 Ciclos da Vida 9 · Vigilância Sanitária e Segurança dos Alimentos 8 · Alimentação Coletiva e
 EAN 5 · Segurança do Paciente, LGPD e Documentação 3.
 
+### 7.1 Incidência real por assunto (Raio-X Estratégia Saúde, jun/2026)
+
+Material que a Gabriela enviou ("Raio-X Estratégico CEBRASPE", Prof. Amanda Menon). É uma
+contagem de 3 provas: PF 2025 (C/E, 70 itens), Boa Vista/RR 2025 e Camaçari/BA 2024 (as duas
+de múltipla escolha). Use para pesar os assuntos dentro da Nutrição:
+
+| Assunto | Peso | Subtemas que mais caem |
+|---|---|---|
+| Dietoterapia / Nutrição clínica | ~41% | DM, DRC, dislipidemias, HAS, TNE/TNP, obesidade, hepatopatias, dietas hospitalares (consistências), interação fármaco-nutriente, caquexia/oncologia, DPOC, disfagia |
+| Nutrição básica | ~20% | digestão e absorção, macro, vitaminas e minerais (carências e excessos), biodisponibilidade (oxalato, fitato, vit. C + ferro), fibras, IG |
+| Higiene e controle sanitário | ~11% | APPCC (7 princípios, PCC), MBP e POP (RDC 216/2004, RDC 275/2002), DTA (Salmonella, S. aureus, C. perfringens, B. cereus, E. coli O157:H7), tempo-temperatura, desinfecção × higienização |
+| Saúde pública / atenção básica | ~9% | SUS, PNAN, SISVAN/VAN, SAN e EBIA, carências (vit. A, ferro, iodo), eMulti/NASF |
+| Avaliação nutricional | todas as provas | IMC, circunferências, dobras, ASG (A/B/C; perda de peso 5% e 10%), semiologia (queilose, pelagra, Bitot), R24h, índices por fase da vida |
+| Outros | resto | EAN, Guia Alimentar, Código de Ética (venda casada, comissão), atividade física, BLH/lactário (RDC 171/2006, RDC 50/2002), ciclos da vida, técnica dietética, transtornos alimentares |
+
+O que repetir nos itens, segundo esse material:
+- **Caso clínico com exames limítrofes.** Exemplo da PF 2025: glicemia de jejum 125 e HbA1c 6,0%
+  apresentadas como "diabetes". O item é Errado, porque é pré-diabetes (DM exige jejum ≥ 126
+  ou HbA1c ≥ 6,5%). Varie o valor que fica no limite.
+- **Item certo na conduta e errado no diagnóstico**, ou o inverso.
+- **Mistura de conceitos de áreas diferentes.** Exemplo: "SAN é garantida com BPF + APPCC"
+  confunde segurança sanitária com segurança alimentar e nutricional.
+- **"Exclusivo", "privativo", "obrigatoriamente".** Exemplos: "VAN é atividade exclusiva do
+  nutricionista" e "o NASF deverá ter obrigatoriamente nutricionista" são ambos Errados.
+- **Guia Alimentar não fixa porções.** Itens que atribuem ao Guia números ou porções ideais são
+  Errados.
+- **Diretrizes da SBD.** As de 2025 não fixam percentuais rígidos de macronutrientes, mas a
+  tabela de 2023 ainda é cobrada: CHO 45–60% (≥ 130 g), sacarose ≤ 5%, fibra ≥ 14 g/1000 kcal,
+  gordura 20–35%, saturada < 6%, proteína 15–20%, sódio ≤ 2000 mg. Quando houver conflito,
+  cite a fonte no enunciado.
+- **PCDF 2025 (nutricionista, C/E)** é a prova Cebraspe mais próxima no DF. Cobrou semiologia,
+  R24h, Guia Alimentar, VAN, desnutrição primária × secundária e trigo sarraceno (sem glúten).
+
 ---
 
 ## 8. Receita para gerar um simulado
