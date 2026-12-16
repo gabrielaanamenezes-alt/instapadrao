@@ -18,6 +18,12 @@ Quando ela pedir **tema de redação**, **correção de redação** ou ajuda com
 (nota por aspecto, lista de erros e NPD = NC − 6 × NE ÷ TL). Guia visual dela: artifact
 "Discursiva SES-DF – Redação e Atualidades" (https://claude.ai/artifact/35tGg9b4JpYqEZq7B69iUV).
 
+## Conteúdo e resumos dos assuntos
+
+Quando ela pedir **conteúdo**, **resumo**, **aula** ou **explicação** de um tópico do edital,
+siga `cebraspe/MODELO_RESUMO.md`. Os resumos prontos ficam em `cebraspe/resumos/`: leia o do
+assunto antes de refazer.
+
 ## Provas reais de referência
 
 `cebraspe/provas/` tem o texto de cadernos oficiais do Cebraspe: Nutrição SESAU/AL 2026 (o mais
