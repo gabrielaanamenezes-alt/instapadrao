@@ -30,10 +30,15 @@ assunto antes de refazer.
 parecido com a SES-DF), Nutrição HUB 2018 e as discursivas da SESAU/AL 2026. Use-os como padrão de
 estilo e nível; não copie itens literalmente para os simulados.
 
-## Jogo de memorização "Complete a lei"
+## Jogo "Complete a lei" (dentro do sistema de estudos)
 
-Artifact https://claude.ai/artifact/8Xd7zC3rbHvC9ECfSLBXt3, fonte em `cebraspe/jogo/`. São frases com
-lacuna e 4 alternativas, em que as erradas são as trocas típicas da banca (número, prazo, quórum,
-órgão). Cada tema é um arquivo de cartas, como `lodf1.js`. Não mude os ids das cartas nem a chave
-`complete-<tema>-<id>`: o progresso dela depende disso. Hoje a página lê só o primeiro tema
-(`TEMAS[0]`); ao incluir o segundo, crie a escolha de tema.
+Fonte do sistema em `cebraspe/sistema/` (artifact 5A35wDoEvKT3VLeqPwtKUh); ao mudar, publique os mesmos
+arquivos nele. Antes de editar, confira se a versão no ar é igual à do repositório.
+
+- `simulados.json`: todos os simulados, com gabarito, comentário e assunto por item (`e` e `b` são os erros
+  e brancos que ela já contou no chat). **Ao criar um simulado novo, inclua-o aqui**, para ela poder contar
+  o resultado por voz no sistema.
+- `lodf1.js` e `cartas2.js`: frases com lacuna; as alternativas erradas são as trocas típicas da banca.
+  Não mude os ids das cartas: o progresso dela (`complete-<tema>-<id>`) depende disso.
+- `jogo.js`: o jogo, a leitura da fala e o panorama. Item errado sem frase pronta entra como Certo ou Errado,
+  e o Claude da própria página pode criar a frase com lacuna.
