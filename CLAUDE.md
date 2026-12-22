@@ -29,3 +29,11 @@ assunto antes de refazer.
 `cebraspe/provas/` tem o texto de cadernos oficiais do Cebraspe: Nutrição SESAU/AL 2026 (o mais
 parecido com a SES-DF), Nutrição HUB 2018 e as discursivas da SESAU/AL 2026. Use-os como padrão de
 estilo e nível; não copie itens literalmente para os simulados.
+
+## Jogo de memorização "Complete a lei"
+
+Artifact https://claude.ai/artifact/8Xd7zC3rbHvC9ECfSLBXt3, fonte em `cebraspe/jogo/`. São frases com
+lacuna e 4 alternativas, em que as erradas são as trocas típicas da banca (número, prazo, quórum,
+órgão). Cada tema é um arquivo de cartas, como `lodf1.js`. Não mude os ids das cartas nem a chave
+`complete-<tema>-<id>`: o progresso dela depende disso. Hoje a página lê só o primeiro tema
+(`TEMAS[0]`); ao incluir o segundo, crie a escolha de tema.
