@@ -23,4 +23,15 @@ O antigo, só da SES-DF, não recebe mais simulados.
 O visual dos PDFs é o do "Treino Cebraspe": título azul, cartões por bloco, C e E à direita, folha de
 respostas e gabarito comentado com selo verde (C) e vermelho (E).
 
+## Regra fixa: todo PDF de teoria vira lição no jogo
+O jogo tem dois modos: "Jogar o que errei" e "Aprender a teoria". Quando a usuária mandar um PDF de aula ou uma
+diretriz, transforme em lições em `teoria.js` do mesmo artifact, sem perguntar:
+
+1. Uma lição por ponto do assunto: `L(matéria, id, [itens do edital], nome, fonte, [5 a 7 frases de leitura],
+   [frases que já existem], [[id novo, frase com {}, certa, [3 erradas], explicação]])`. De 6 a 13 questões por lição.
+2. Escreva com palavras próprias, simples e curtas. Nunca copie o texto do cursinho. Cite a fonte e o ano da diretriz.
+3. Confira números e prazos na fonte oficial e avise quando a aula estiver desatualizada.
+4. Não mude ids que já existem. Matéria nova entra com `novo(id, nome, disciplina, depois de qual)`.
+5. O artifact não tem mais caderno de erros, a pedido dela: o jogo faz esse papel.
+
 O repositório é público: não salve aqui resultados nem dados pessoais da usuária.
